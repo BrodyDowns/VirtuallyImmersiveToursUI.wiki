@@ -5,6 +5,7 @@ This page will document ideas to implement into the UI
 3. An information box that displays general information like location, date and time, elevation, etc.
 4. Ability to control movement and interact with objects with a handheld controller.
 5. A menu to change various settings such as controller sensitivity, walking sensitivity, lighting, etc.
+6. Give user ability to turn the scene without turning themselves
 
 ## User Guidance
 * Line drawn on ground to guide user to destination
