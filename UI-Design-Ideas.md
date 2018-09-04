@@ -6,6 +6,11 @@ This page will document ideas to implement into the UI
 4. Ability to control movement and interact with objects with a handheld controller.
 5. A menu to change various settings such as controller sensitivity, walking sensitivity, lighting, etc.
 
+## Guide User 
+* Line drawn on ground to guide user to destination
+* Arrow on screen to point user in direction of destination
+* Words/Signs on screen
+* Audio cues telling user directions
 
 
 ### Resources
