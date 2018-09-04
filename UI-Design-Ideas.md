@@ -1,4 +1,4 @@
-This page will document ideas to implement into the UI
+### UI Design Ideas
 
 ## Menu
 * A drop-down menu that has a list of locations you can explore.
