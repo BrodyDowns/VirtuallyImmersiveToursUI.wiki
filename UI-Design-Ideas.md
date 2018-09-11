@@ -1,4 +1,4 @@
-### UI Design Ideas
+# UI Design Ideas
 
 ## Menu
 * A drop-down menu that has a list of locations you can explore.
