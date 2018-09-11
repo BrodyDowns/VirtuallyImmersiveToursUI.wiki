@@ -1,5 +1,12 @@
 # UI Design Ideas
 
+## User Guidance
+* Line drawn on ground to guide user to destination
+* Arrow on screen to point user in direction of destination
+* Words/Signs on screen
+* Audio cues telling user directions
+* Moving guide that user can follow
+
 ## Menu
 * A drop-down menu that has a list of locations you can explore.
 * An information box that displays general information like location, date and time, elevation, etc.
@@ -12,13 +19,6 @@
 ## Handling Boundaries
 * Audio or visual cues that tell you when you're running into a boundary.
 * Give user ability to turn the scene without turning themselves
-
-## User Guidance
-* Line drawn on ground to guide user to destination
-* Arrow on screen to point user in direction of destination
-* Words/Signs on screen
-* Audio cues telling user directions
-* Moving guide that user can follow
 
 ## Handling Stairs
 * Have user automatically walk up stairs
