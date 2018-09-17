@@ -2,4 +2,6 @@ This page will contain documentation about how to implement various UI component
 
 # Controllers
 
-Looks like the best way to implement movement controls with the Vive is to use the SteamVR plugin from the asset store. There's quite a few tutorials, but here's a short [video tutorial](https://www.youtube.com/watch?v=EUnQ4whsQcU) and a nice [written tutorial](https://www.raywenderlich.com/792-htc-vive-tutorial-for-unity) that might be useful.
+Looks like the best way to implement movement controls with the Vive is to use the SteamVR plugin from the asset store. There's quite a few tutorials online, but here's a short [video tutorial](https://www.youtube.com/watch?v=EUnQ4whsQcU) and a nice [written tutorial](https://www.raywenderlich.com/792-htc-vive-tutorial-for-unity) that should be useful.
+
+The video tutorial also provides a way to restrict vertical movement.
