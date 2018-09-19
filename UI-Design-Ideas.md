@@ -14,6 +14,8 @@
 
 ## Controller Interface
 * [HTC Vive Controller Specs](https://www.vive.com/us/support/vive/category_howto/about-the-controllers.html)
+* Right hand controller
+** hello
 * Ability to control movement with a handheld controller.
 * Ability to interact with objects with a handheld controller.
 
