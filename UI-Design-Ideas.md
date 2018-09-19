@@ -16,7 +16,8 @@
 * [HTC Vive Controller Specs](https://www.vive.com/us/support/vive/category_howto/about-the-controllers.html)
 ### Right hand controller
 * Rotational movement with trackpad.
-* Ability to interact with objects with a handheld controller.
+* Float up with trigger.
+* Float down with grip button.
 
 ## Handling Boundaries
 * Audio or visual cues that tell you when you're running into a boundary.
