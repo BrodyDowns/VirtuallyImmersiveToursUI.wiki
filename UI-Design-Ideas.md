@@ -13,10 +13,9 @@
 * A menu to change various settings such as controller sensitivity, walking sensitivity, lighting, etc.
 
 ## Controller Interface
-* [HTC Vive Controller Specs](https://www.vive.com/us/support/vive/category_howto/about-the-controllers.html)
+    * [HTC Vive Controller Specs](https://www.vive.com/us/support/vive/category_howto/about-the-controllers.html)
 ### Right hand controller
-** hello
-* Ability to control movement with a handheld controller.
+* Rotational movement with trackpad.
 * Ability to interact with objects with a handheld controller.
 
 ## Handling Boundaries
