@@ -19,6 +19,9 @@
 * Float up with trigger.
 * Float down with grip button.
 
+### Left hand controller
+*TBD
+
 ## Handling Boundaries
 * Audio or visual cues that tell you when you're running into a boundary.
 * Give user ability to turn the scene without turning themselves
