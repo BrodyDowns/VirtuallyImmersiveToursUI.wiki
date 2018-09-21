@@ -20,7 +20,7 @@
 * Float down with grip button.
 
 ### Left hand controller
-*TBD
+*Forward / Backward / Left / Right movement with trackpad. 
 
 ## Handling Boundaries
 * Audio or visual cues that tell you when you're running into a boundary.
