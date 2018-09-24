@@ -14,10 +14,10 @@
 
 ## Controller Interface
 * [HTC Vive Controller Specs](https://www.vive.com/us/support/vive/category_howto/about-the-controllers.html)
-### Right hand controller
-* Rotational movement with trackpad.
-* Float up with trigger.
-* Float down with grip button.
+* Right hand controller
+    * Rotational movement with trackpad.
+    * Float up with trigger.
+    * Float down with grip button.
 
 ### Left hand controller
 *Forward / Backward / Left / Right movement with trackpad. 
