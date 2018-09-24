@@ -16,11 +16,13 @@
 * [HTC Vive Controller Specs](https://www.vive.com/us/support/vive/category_howto/about-the-controllers.html)
 * Right hand controller
     * Rotational movement with trackpad.
-    * Float up with trigger.
-    * Float down with grip button.
+    * Grab Objects with Trigger
+    * Float up with grip button
 
-### Left hand controller
-*Forward / Backward / Left / Right movement with trackpad. 
+* Left hand controller
+    * Forward / Backward / Left / Right movement with trackpad. 
+    * Grab Objects with Trigger
+    * Float down with grip button
 
 ## Handling Boundaries
 * Audio or visual cues that tell you when you're running into a boundary.
