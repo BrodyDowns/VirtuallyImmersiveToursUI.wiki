@@ -14,6 +14,7 @@
 
 ## Controller Interface
 * [HTC Vive Controller Specs](https://www.vive.com/us/support/vive/category_howto/about-the-controllers.html)
+* [Controller Interface Graphic](https://i.imgur.com/l1d7Leb.png) ![Controller Interface Graphic](https://i.imgur.com/l1d7Leb.png)
 * Right hand controller
     * Rotational movement with trackpad.
     * Grab Objects with Trigger
