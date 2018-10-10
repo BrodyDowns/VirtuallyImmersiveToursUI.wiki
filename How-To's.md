@@ -15,7 +15,7 @@ Scripts that control movement:
 
 In order to use the pathfinder in a scene, the scene must have a NavMesh built for it. The NavMesh defines the walkable areas of the scene. [How to build a NavMesh](https://docs.unity3d.com/Manual/nav-BuildingNavMesh.html).
 
-The pathfinding script calculates a NavMeshPath and uses a LineRenderer to draw the path between two objects.
+The pathfinding script calculates a [NavMeshPath](https://docs.unity3d.com/ScriptReference/AI.NavMeshPath.html) and uses a    [LineRenderer](https://docs.unity3d.com/ScriptReference/LineRenderer.html) to draw the path between two objects.
 
 Scripts that define Pathfinder
 * LineAgent.cs: Creates a path from a GameObject to a target GameObject. 
