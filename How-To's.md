@@ -7,7 +7,7 @@ The controls and scripts were made to work with the HTC Vive. The [SteamVR Plugi
 
 Remove any existing camera object and add the Camera Rig prefab to the Heirarchy (Assets > SteamVR > Prefabs > [Camera Rig]).
 
-The Following scrips must be added as components to the left or right controllers.
+The Following scrips must be added as components to the left and/or right controllers.
 
 Scripts that control movement:
 * VRTouchpadMove.cs: Controls left controller trackpad movement. 
