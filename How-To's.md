@@ -10,3 +10,14 @@ Scripts that control movement:
 * VRTouchpadMove.cs: Controls left controller trackpad movement. 
 * VRTouchpadRotate.cs: Controls right controller trackpad rotation. 
 * ControllerGrabObject.cs: Enables controller to grab and move objects.
+
+# Pathfinder
+
+In order to use the pathfinder in a scene, the scene must have a NavMesh built for it. The NavMesh defines the walkable areas of the scene. [How to build a NavMesh](https://docs.unity3d.com/Manual/nav-BuildingNavMesh.html).
+
+The pathfinding script calculates a NavMeshPath and uses a LineRenderer to draw the path between two objects.
+
+Scripts that define Pathfinder
+* LineAgent.cs: Creates a path from a GameObject to a target GameObject. 
+
+  
