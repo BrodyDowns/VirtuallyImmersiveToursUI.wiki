@@ -1,4 +1,3 @@
-``# UI Design Ideas
 
 ## User Guidance
 * Line drawn on ground to guide user to destination **[Implemented]**
