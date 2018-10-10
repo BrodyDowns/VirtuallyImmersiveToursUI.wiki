@@ -1,4 +1,4 @@
-# UI Design Ideas
+``# UI Design Ideas
 
 ## User Guidance
 * Line drawn on ground to guide user to destination
@@ -12,7 +12,7 @@
 * An information box that displays general information like location, date and time, elevation, etc.
 * A menu to change various settings such as controller sensitivity, walking sensitivity, lighting, etc.
 
-## Controller Interface
+## Controller Interface [Implemented]
 * [HTC Vive Controller Specs](https://www.vive.com/us/support/vive/category_howto/about-the-controllers.html)
 * [Controller Interface Graphic](https://i.imgur.com/l1d7Leb.png) ![Controller Interface Graphic](https://i.imgur.com/l1d7Leb.png)
 
