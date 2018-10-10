@@ -1,7 +1,7 @@
 ``# UI Design Ideas
 
 ## User Guidance
-* Line drawn on ground to guide user to destination [Implemented]
+* Line drawn on ground to guide user to destination **[Implemented]**
     * Line navigates around walls/obstacles 
     * Script can be added to a game object to draw a line from the object to the user
 
