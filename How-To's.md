@@ -4,7 +4,7 @@ This page will contain documentation about how to implement various UI component
 
 The controls and scripts were made to work with the HTC Vive. The [SteamVR Plugin](https://assetstore.unity.com/packages/tools/integration/steamvr-plugin-32647) from the Unity asset store must be installed to use the controllers.
 
-Add the Camera Rig prefab to the Heirarchy (Assets > SteamVR > Prefabs > [Camera Rig])
+Remove any existing camera object and add the Camera Rig prefab to the Heirarchy (Assets > SteamVR > Prefabs > [Camera Rig]).
 
 The Following scrips must be added as components to the left or right controllers. Located in Assets > Scripts.
 
