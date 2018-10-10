@@ -2,14 +2,17 @@ This page will contain documentation about how to implement various UI component
 
 # Controllers
 
-Looks like the best way to implement movement controls with the Vive is to use the SteamVR plugin from the asset store. There's quite a few tutorials online, but here's a short [video tutorial](https://www.youtube.com/watch?v=EUnQ4whsQcU) and a nice [written tutorial](https://www.raywenderlich.com/792-htc-vive-tutorial-for-unity) that should be useful.
+The [SteamVR Plugin](https://assetstore.unity.com/packages/tools/integration/steamvr-plugin-32647) from the Unity asset store must be installed to use the controllers.
 
-The video tutorial also provides a way to restrict vertical movement.
+Add the Camera Rig prefab to the Heirarchy (Assets > SteamVR > Prefabs > [Camera Rig])
+
+The Following scrips must be added as components to the left or right controllers. Located in Assets > Scripts.
 
 Scripts that control movement:
 * VRTouchpadMove.cs: Controls left controller trackpad movement. 
 * VRTouchpadRotate.cs: Controls right controller trackpad rotation. 
-* ControllerGrabObject.cs: Enables controller to grab and move objects.
+* ControllerGrabObject.cs: Enables controllers to grab and move objects with trigger.
+* VRControllerFloat.cs: Enables controllers to float up or down with grip button. Must change direction variable to control direction.
 
 # Pathfinder
 
