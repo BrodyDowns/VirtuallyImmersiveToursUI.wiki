@@ -21,7 +21,9 @@ In order to use the pathfinder in a scene, the scene must have a NavMesh built f
 
 The pathfinding script calculates a [NavMeshPath](https://docs.unity3d.com/ScriptReference/AI.NavMeshPath.html) and uses a    [LineRenderer](https://docs.unity3d.com/ScriptReference/LineRenderer.html) to draw the path between two objects.
 
+To create a line from an object to the user using the HTC Vive + SteamVR set up, the following script must be attached to object you wish to draw a line to. The target variable must then be set to [Camera (head)].
+
 Scripts that define Pathfinder
-* LineAgent.cs: Creates a path from a GameObject to a target GameObject. Must be attached to object you wish to draw a line to. The target variable must then be set to [Camera (head)].
+* LineAgent.cs: Creates a path from a GameObject to a target GameObject. 
 
   
