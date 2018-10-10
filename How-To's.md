@@ -1,4 +1,5 @@
-This page will contain documentation about how to implement various UI components.
+This page will contain documentation about how to implement various UI components. All scripts are located in (Assets > Scripts).
+
 
 # Controllers
 
@@ -6,7 +7,7 @@ The controls and scripts were made to work with the HTC Vive. The [SteamVR Plugi
 
 Remove any existing camera object and add the Camera Rig prefab to the Heirarchy (Assets > SteamVR > Prefabs > [Camera Rig]).
 
-The Following scrips must be added as components to the left or right controllers. Located in Assets > Scripts.
+The Following scrips must be added as components to the left or right controllers.
 
 Scripts that control movement:
 * VRTouchpadMove.cs: Controls left controller trackpad movement. 
@@ -21,6 +22,6 @@ In order to use the pathfinder in a scene, the scene must have a NavMesh built f
 The pathfinding script calculates a [NavMeshPath](https://docs.unity3d.com/ScriptReference/AI.NavMeshPath.html) and uses a    [LineRenderer](https://docs.unity3d.com/ScriptReference/LineRenderer.html) to draw the path between two objects.
 
 Scripts that define Pathfinder
-* LineAgent.cs: Creates a path from a GameObject to a target GameObject. 
+* LineAgent.cs: Creates a path from a GameObject to a target GameObject. Must be attached to object you wish to draw a line to. The target variable must then be set to [Camera (head)].
 
   
