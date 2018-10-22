@@ -27,7 +27,7 @@ Scripts that define Pathfinder
 * LineAgent.cs: Creates a path from a GameObject to a target GameObject. 
 
 
-# Teleporting (change scenes)
+# Teleport Pad (change scenes)
 
 In order to teleport to different scenes, the scenes must first be present in the build settings for the project.
 Here is some information regarding the build settings and how to add scenes to the project.
