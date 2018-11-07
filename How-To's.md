@@ -38,3 +38,12 @@ The teleport script can be dropped onto an object like any other component.  It 
 Scripts
 * Teleport.cs
   
+
+# Menu
+
+The SteamVR_TrackedController.cs script from the SteamVR plugin and our custom SteamVR_LaserPointer.cs script must be added to one of the controllers. The MenuHandler.cs can be added to any object - Passing in the relevant menu and controller to the component. The FollowTarget.cs script can be added to an object to make it follow both the position and rotation of another object. Our MenuSystem prefab gives an example of how to make a head tracking menu system that interacts with the laser pointers.
+
+Scripts:
+SteamVR_LaserPointer.cs
+MenuHandler.cs
+FollowTarget.cs
