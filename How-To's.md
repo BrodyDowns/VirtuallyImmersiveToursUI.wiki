@@ -21,7 +21,7 @@ In order to use the pathfinder in a scene, the scene must have a NavMesh built f
 
 The pathfinding script calculates a [NavMeshPath](https://docs.unity3d.com/ScriptReference/AI.NavMeshPath.html) and uses a    [LineRenderer](https://docs.unity3d.com/ScriptReference/LineRenderer.html) to draw the path between two objects.
 
-To create a line from an object to the user using the HTC Vive + SteamVR set up, the following script must be attached to object you wish to draw a line to. The target variable must then be set to [Camera (head)].
+To create a line from an object to the user using the HTC Vive + SteamVR set up, the following script must be attached to object you wish to draw a line to. The target variable must then be set to [Camera (head)]. Ultimately any gameObject can be a target.  
 
 Scripts that define Pathfinder
 * LineAgent.cs: Creates a path from a GameObject to a target GameObject. 
@@ -33,7 +33,7 @@ In order to teleport to different scenes, the scenes must first be present in th
 Here is some information regarding the build settings and how to add scenes to the project.
 * [Build Settings](https://docs.unity3d.com/Manual/BuildSettings.html)
 
-The teleport script can be dropped onto an object like any other component.  It takes the name of the scene as the target scene to teleport to. The script uses colliders to detect if the scene should change.  If the collider around the user enters the collider of the object that possesses the teleport component, the scene will change to the desired scene specified by name.  This means some kind of collider needs to be implemented around the user.
+The teleport script can be dropped onto an object like any other component.  It takes the name of the scene as the target scene to teleport to. The script uses colliders to detect if the scene should change.  If the collider around the user enters the collider of the object that possesses the teleport component, the scene will change to the desired scene specified by name.  This means some kind of collider needs to be implemented around the user.  Also, the [CameraRig] gameObject is transferred over to the new scene.  Make sure the default camera in the destination scene is deleted to avoid unexpected behavior from the [CameraRig]. 
 
 Scripts
 * Teleport.cs
@@ -41,7 +41,7 @@ Scripts
 
 # Menu
 
-The SteamVR_TrackedController.cs script from the SteamVR plugin and our custom SteamVR_LaserPointer.cs script must be added to one of the controllers. The MenuHandler.cs can be added to any object - Passing in the relevant menu and controller to the component. The FollowTarget.cs script can be added to an object to make it follow both the position and rotation of another object. Our MenuSystem prefab gives an example of how to make a head tracking menu system that interacts with the laser pointers.
+The SteamVR_TrackedController.cs script from the SteamVR plugin and our custom SteamVR_LaserPointer.cs script must be added to one of the controllers. The MenuHandler.cs can be added to any object - Passing in the relevant menu and controller to the component. The FollowTarget.cs script can be added to an object to make it follow both the position and rotation of another object. Our MenuSystem prefab gives an example of how to make a head tracking menu system that interacts with the laser pointers.  It is recommended to make the MenuSystem a child of the [CameraRig] gameObject especially if teleporting to a new scene is required, else a new instance of the MenuSystem must be added to each individual scene that needs it. 
 
 Scripts:
 * SteamVR_LaserPointer.cs
